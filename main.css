@@ -1,0 +1,283 @@
+/* poppins-100 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 100;
+  src: url('../fonts/poppins-v24-latin-100.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-200 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 200;
+  src: url('../fonts/poppins-v24-latin-200.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-300 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 300;
+  src: url('../fonts/poppins-v24-latin-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/poppins-v24-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/poppins-v24-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/poppins-v24-latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/poppins-v24-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-800 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 800;
+  src: url('../fonts/poppins-v24-latin-800.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-900 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 900;
+  src: url('../fonts/poppins-v24-latin-900.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    max-width: 1450px;
+    margin: 0 auto;
+}
+.header-div{
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.list{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.list-div{
+    display: flex;
+    gap: 35px;
+    padding-right: 50px;
+}
+.logo-div{
+    padding-left: 35px;
+}
+.item{
+    font-family: Poppins;
+}
+.sing-up-button{
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    font-family: Poppins;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 10px;
+}
+.title{
+    text-align: center;
+    padding-top: 50px;
+    font-family: Poppins;
+    font-size: 50px;
+}
+.search{
+    border: none;
+    border-radius: 50px;
+    height: 40px;
+    margin-left: 550px;
+    margin-top: 40px;
+    background-color: rgba(242, 242, 242, 1);
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 20px;
+    border-radius: 10px;
+    font-family: Poppins;
+}
+.search-img{
+    width: 40px;
+    position: relative;
+    top: 20px;
+    right: 35px;
+}
+.png{
+    text-align: center;
+    padding-top: 50px;
+    padding-left: 400px;
+}
+.bloger{
+    background-image: url(./imges/orqa.svg);
+    background-repeat: no-repeat;
+    background-size: 1000px;
+    margin-top: 100px;
+    margin-left: 100px;
+}
+.move-faster{
+    font-family: Poppins;
+    padding-top: 200px;
+    padding-left: 50px;
+    font-size: 50px;
+}
+.move-faster-text{
+    color: gray;
+    font-family: Poppins;
+    padding-left: 50px;
+    font-size: 25px;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+    padding-right: 50px;
+    padding-top: 50px;
+}
+.Our{
+    text-align: center;
+    padding-top: 50px;
+    font-family: Poppins;
+}
+.Our-text{
+    text-align: center;
+    font-family: Poppins;
+    color: gray;
+}
+.refer-h3{
+    color: black;
+    font-family: Poppins;
+    padding-left: 100px;
+}
+.refer-h2{
+    color: black;
+    font-family: Poppins;
+    padding-left: 200px;
+}
+.flex2{
+    display: flex;
+    align-items: center;
+    padding-top: 20px;
+    padding-left: 50px;
+    gap: 140px;
+}
+.refer-text{
+    color: gray;
+    font-family: Poppins;
+    padding-left: 25px;
+}
+.refer-text2{
+    color: gray;
+    font-family: Poppins;
+    padding-left: 125px;
+}
+.img1{
+    padding-top: 100px;
+}
+.subscribe{
+    background-color: rgba(231, 240, 255, 1);
+    padding-left: 100px;
+    margin-top: 150px;
+}
+.title-prefooter{
+    font-family: Poppins;
+    font-size: 50px;
+    padding-top: 50px;
+}
+.prefooter-text{
+    color: gray;
+    font-family: Poppins;
+    padding-top: 20px;
+}
+.search-prefooter{
+    margin-top: 40px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 100px;
+    border-radius: 10px;
+}
+.p{
+    padding-top: 55px;
+    color: white;
+    padding-left: 150px;
+}
+.site-footer{
+    background-color: black;
+}
+.about-us{
+    color: white;
+    font-family: Poppins;
+}
+.flex3{
+    display: flex;
+}
+.list-footer{
+    padding-top: 50px;
+    margin-left: 222px;
+    list-style: none;
+}
+.item-footer{
+    color: white;
+    font-family: Poppins;
+    padding-top: 10px;
+}
+.hero-input{
+    display: flex;
+    align-items: center;
+}
+.search2{
+    border: none;
+    border-radius: 50px;
+    height: 40px;
+    margin-top: 40px;
+    background-color: rgba(242, 242, 242, 1);
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 20px;
+    border-radius: 10px;
+    font-family: Poppins;   
+}
+.search-img2{
+    width: 40px;
+    position: relative;
+    top: 15px;
+    right: 35px;
+}
+.wallet-2022{
+    font-family: Poppins;
+}
